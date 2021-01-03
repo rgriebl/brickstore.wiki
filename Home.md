@@ -1,1 +1,3 @@
-Welcome to the brickstore wiki!
+Welcome to the BrickStore wiki!
+
+- [[Translating BrickStore]]
