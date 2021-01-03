@@ -7,13 +7,13 @@ Partial, currently unmaintained translations:
 - Dutch
 - Slovene
 
-See also this file for a list of (ex) maintainers: https://github.com/rgriebl/brickstore/blob/master/translations/translations.xml
+See also this file for a list of (ex) maintainers: <https://github.com/rgriebl/brickstore/blob/master/translations/translations.xml>
 
 If you want to translate BrickStore into another language, you need to do three things:
 
 ### Get the translation source file
 
-Check if a (partial) translation already exists for the language you are aiming for here: https://github.com/rgriebl/brickstore/blob/master/translations
+Check if a (partial) translation already exists for the language you are aiming for here: <https://github.com/rgriebl/brickstore/blob/master>/translations
 
 If it doesn't exist yet, then please open an issue on GitHub, so that I can add that language to the build process first.
 
@@ -21,7 +21,7 @@ If it does already exist, you need to download the `brickstore_XX.ts` file. You 
 
 ### Run the translation tool, called Qt Linguist
 
-If you are using Windows, you can download a standalone version of Linguist from here: https://github.com/thurask/Qt-Linguist/releases
+If you are using Windows, you can download a standalone version of Linguist from here: <https://github.com/thurask/Qt-Linguist/releases>
 
 Linux users can just install it: for Debian/Ubuntu the package is called `qttools5-dev-tools`
 
