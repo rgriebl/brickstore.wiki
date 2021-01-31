@@ -13,8 +13,7 @@ If you want to translate BrickStore into another language, you need to do three 
 
 ### Get the translation source file
 
-Check if a (partial) translation already exists for the language you are aiming for here: <https://github.com/rgriebl/brickstore/blob/master>/translations
-
+Check if a (partial) translation already exists for the language you are aiming for here: <https://github.com/rgriebl/brickstore/blob/master/translations>
 If it doesn't exist yet, then please open an issue on GitHub, so that I can add that language to the build process first.
 
 If it does already exist, you need to download the `brickstore_XX.ts` file. You can either use `git` commands to clone the repository, or you can simply just download the one file using GitHub's web interface: in the list of translations files (see link above), click the language of your choice, then right-click the `Raw` button and select `Save Link as...` from your browser's context menu.
