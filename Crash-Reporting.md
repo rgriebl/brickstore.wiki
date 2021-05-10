@@ -1,6 +1,6 @@
 # Crash Reporting
 
-In an effort to make BrickStore more stable, basic crash reporting support has been added. This feature is disabled by default, but since the provided information is incredibly useful in determining both the stability of the software as well as for fixing any stability issues, BrickStore builds with this feature will explicitly request it to be enabled.
+In an effort to make BrickStore more stable, basic crash reporting support via [Sentry](https://sentry.io/) has been added. This feature is disabled by default, but since the provided information is incredibly useful in determining both the stability of the software as well as for fixing any stability issues, BrickStore builds with this feature will explicitly request it to be enabled.
 
 Please consider enabling this feature when available. If you have any doubts about what information is being submitted and how it is used, please read the details below. Crash reporting can be enabled or disabled at any time in the Settings dialog.
 
