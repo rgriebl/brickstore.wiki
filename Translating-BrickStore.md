@@ -41,7 +41,7 @@ If you want to cycle through all the untranslated entries, then `Ctrl+J` / `Ctrl
 From the Qt Linguist tool, generate a binary representation (`brickstore_XX.qm`) of your translation work via `File` > `Release As...`.
 Now (re)start BrickStore with the additional command line option `--load-translation path/to/brickstore_XX.qm`
 
-BrickStore will start with your specified `qm` file. If you switch languages in the Settings dialog, your custom translation will not be used anymore until you restart BrickStore again with the aforementioned command line option.
+BrickStore will now use your specified `qm` file, with English as a fallback for missing translations. Please note, that switching languages in the Settings dialog will not have any effect as long as you start BrickStore with the `--load-translation` command line switch.
 
 ## Get your translations into BrickStore
 
