@@ -9,16 +9,16 @@ Partial, currently unmaintained translations:
 
 See also this file for a list of (ex) maintainers: <https://github.com/rgriebl/brickstore/blob/master/translations/translations.xml>
 
-If you want to translate BrickStore into another language, you need to do three things:
+Here's how you can translate BrickStore into another language:
 
 ## Get the sources
 
 Check if a (partial) translation already exists for the language you are aiming for here: <https://github.com/rgriebl/brickstore/blob/master/translations>
-If it doesn't exist yet, then please open an issue on GitHub, so that I can add that language to the build process first.
+If it doesn't exist yet, then please open an issue on GitHub, so that I can add an empty translation as a starting point.
 
-If it does already exist, you need to either clone the git repository or download it as a ZIP file: [Download link](https://github.com/rgriebl/brickstore/archive/refs/heads/master.zip)
+You then need to either clone the git repository or download it as a ZIP file: [Download link](https://github.com/rgriebl/brickstore/archive/refs/heads/master.zip) and unpack it.
 
-## Run the translation tool, called Qt Linguist
+## Get the translation tool, called Qt Linguist
 
 If you are using Windows, you can download a standalone version of Linguist from here: <https://github.com/thurask/Qt-Linguist/releases/download/20211010/linguist_6.2.0.zip>. You only need the `linguist.exe` file from the downloaded ZIP!
 
