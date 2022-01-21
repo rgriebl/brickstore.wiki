@@ -17,7 +17,7 @@ You can simply run the `x64` installer to overwrite your already installed `x86`
 You can download the installer here: https://github.com/rgriebl/brickstore/releases
 
 
-## Update available - 2022-01-20 [](testing:yes,brickstore.version:2021.10.2)
+## Update available - 2022-01-20 [](brickstore.version:2021.10.2)
 Due to a bug in 2021.10.1 and .2 the normal update mechanism is not working.
 
 There is now a new version (2022.1.1) available, but you have to manually install the update this one time.
