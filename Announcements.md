@@ -24,7 +24,7 @@ There is now a new version (2022.1.2) available, but you have to manually instal
 You can [download it from here](https://github.com/rgriebl/brickstore/releases).
 
 
-## Update available - 2022-01-25 [](brickstore.version:2021.6.1)
+## Update available 2 - 2022-01-25 [](brickstore.version:2021.6.1)
 Due to a bug in 2021.10.1 and .2 the normal update mechanism is not working.
 
 There is now a new version (2022.1.2) available, but you have to manually install the update this one time.
