@@ -17,15 +17,15 @@ You can simply run the `x64` installer to overwrite your already installed `x86`
 You can download the installer here: https://github.com/rgriebl/brickstore/releases
 
 
-## Update available - 2022-01-25 [](brickstore.version:2021.10.2)
+## Update available - 2022-03-03 [](brickstore.version:2021.10.2)
 Due to a bug in 2021.10.1 and .2 the normal update mechanism is not working.
 
-There is now a new version (2022.1.3) available, but you have to manually install the update this one time.
+There is now a new version (2022.3.1) available, but you have to manually install the update this one time.
 You can [download it from here](https://github.com/rgriebl/brickstore/releases).
 
 
-## Update available 2 - 2022-01-25 [](brickstore.version:2021.6.1)
+## Update available 2 - 2022-03-03 [](brickstore.version:2021.6.1)
 Due to a bug in 2021.10.1 and .2 the normal update mechanism is not working.
 
-There is now a new version (2022.1.3) available, but you have to manually install the update this one time.
+There is now a new version (2022.3.1) available, but you have to manually install the update this one time.
 You can [download it from here](https://github.com/rgriebl/brickstore/releases).
