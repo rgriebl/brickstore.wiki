@@ -1,11 +1,18 @@
-BrickStore can easily be built from source. Its only dependency is Qt 5 - the minimum supported version is 5.12.0, preferably you should build against the latest 5.15 release.
+BrickStore can easily be built from source. Its only dependency is Qt:
+ * for the stable `main` branch, only Qt 5.15.2 is supported
+ * for the testing `next` branch, the minimum supported version is Qt 6.2.4
 
 ### Getting Qt
 #### Qt SDK
 The easiest way to get a Qt SDK, is to use Qt's online installer that will install everything you need: Get it from <https://www.qt.io/download-open-source> (scroll way down to `Download the Qt Online Installer`).
 
-* When selecting the components, make sure to enable `Qt Script (deprecated)`. This is still needed for the print report generator.
+* When selecting the components, make sure to enable `Qt Quick 3D` under `Additonal Libraries`, if you want to build the `next` branch.
 * MingW on Windows is untested - please use MSVC 2017 or 2019. If you still want to use MingW, be my guest and create a pull request! 
+
+#### Dependencies on Windows
+When building on Windows, you need two additional pieces of software
+1) InnoSetup 6, installed to the default location: [download here](https://jrsoftware.org/isdl.php)
+1) OpenSSL libraries: install the Win32/Win64 "Light" variant from SLProWeb [download here](https://slproweb.com/products/Win32OpenSSL.html)
 
 #### Qt from Linux package repos
 You can of course also compile against your system's Qt version to get nicer themeing integration. 
