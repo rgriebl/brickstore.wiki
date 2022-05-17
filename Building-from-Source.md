@@ -12,7 +12,7 @@ The easiest way to get a Qt SDK, is to use Qt's online installer that will insta
 #### Dependencies on Windows
 When building on Windows, you need two additional pieces of software
 1) InnoSetup 6, installed to the default location: [download here](https://jrsoftware.org/isdl.php)
-1) OpenSSL libraries: install the Win32/Win64 "Light" variant from SLProWeb [download here](https://slproweb.com/products/Win32OpenSSL.html)
+1) OpenSSL libraries: install the Win32/Win64 1.1 "Light" variant from SLProWeb [download here](https://slproweb.com/products/Win32OpenSSL.html)
 
 #### Qt from Linux package repos
 You can of course also compile against your system's Qt version to get nicer themeing integration. 
