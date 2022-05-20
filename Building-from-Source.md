@@ -29,7 +29,7 @@ The needed packages for Debian and Ubuntu are:
       qt6-gtk-platformtheme qt6-qpa-plugins
 ```
 
-If something is missing, then have a look at the [GitHub build action](https://github.com/rgriebl/brickstore/blob/master/.github/workflows/build_cmake.yml) which always has the latest dependencies (look for `BRICKSTORE_QT6_MODULES` right at the top).
+If something is missing, then have a look at the [GitHub build action](https://github.com/rgriebl/brickstore/blob/main/.github/workflows/build_cmake.yml) which always has the latest dependencies (look for `BRICKSTORE_QT6_MODULES` right at the top).
 
 ### Building
 Either use Qt's Creator IDE (you got this automatically when installing an SDK) or stick to the command line:
