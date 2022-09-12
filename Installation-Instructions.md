@@ -39,5 +39,9 @@ You can read more about AppImages here: https://appimage.org/
 ## Android
 Currently in testing: https://play.google.com/store/apps/details?id=de.brickforge.brickstore
 
+ARMv7 and ARM64 packages are also available for side-loading.
+
 ## iOS
 Currently in non-public Testflight testing.
+
+The IPA package cannot be installed directly, unless you have a jail-broken device.
