@@ -4,7 +4,7 @@ certificates would cost around 200 EUR/year).
 These unblocking procedures are necessary on each update you install!
 
 ## Windows
-Only Windows 10 and 11 and only 64 bit installations are supported. As Windows doesn't have a
+Only Windows 10 and 11, and only 64 bit installations are supported. As Windows doesn't have a
 concept of "universal apps", there are two installers: one for Intel (x64) and one for ARM (arm64).
 
 Start the installer, then when Windows tells you that it "protected your PC", click `More info` to
@@ -35,3 +35,9 @@ software yourself using the classic Unix command: `./configure && make && sudo m
 
 In addition, an AppImage installation is provided, that is completely distribution independent.
 You can read more about AppImages here: https://appimage.org/
+
+## Android
+Currently in testing: https://play.google.com/store/apps/details?id=de.brickforge.brickstore
+
+## iOS
+Currently in non-public Testflight testing.
