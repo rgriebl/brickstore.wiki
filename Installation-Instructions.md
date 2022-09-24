@@ -42,6 +42,6 @@ Currently in testing: https://play.google.com/store/apps/details?id=de.brickforg
 ARMv7 and ARM64 packages are also available for side-loading.
 
 ## iOS
-Currently in non-public Testflight testing.
+Currently in public Testflight testing: https://testflight.apple.com/join/qIu2smfl
 
 The IPA package cannot be installed directly, unless you have a jail-broken device.
