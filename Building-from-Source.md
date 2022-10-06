@@ -1,6 +1,6 @@
 BrickStore can easily be built from source. Its only dependency is Qt:
  * for the commits until and including the tag `v2022.4.1`, the only supported version is Qt 5.15.2
- * for the commits after the tag `v2022.4.1`, the minimum supported version is Qt 6.2.4
+ * for the commits after the tag `v2022.4.1`, the minimum supported version is Qt 6.2.4, but 6.4.0 is recommended
 
 ### Getting Qt
 #### Qt SDK
@@ -12,7 +12,7 @@ The easiest way to get a Qt SDK, is to use Qt's online installer that will insta
 #### Dependencies on Windows
 When building on Windows, you need two additional pieces of software:
 1) InnoSetup 6, installed to the default location: [download here](https://jrsoftware.org/isdl.php)
-1) OpenSSL libraries: install the Win32/Win64 1.1 "Light" variant from SLProWeb [download here](https://slproweb.com/products/Win32OpenSSL.html)
+1) OpenSSL libraries, ONLY needed for Qt 5.15 based builds: install the Win32/Win64 1.1 "Light" variant from SLProWeb [download here](https://slproweb.com/products/Win32OpenSSL.html)
 
 #### Qt from Linux package repos
 You can of course also compile against your system's Qt version to get nicer themeing integration. 
@@ -34,5 +34,5 @@ If something is missing, then have a look at the [GitHub build action](https://g
 ### Building
 Either use Qt's Creator IDE (you got this automatically when installing an SDK) or stick to the command line:
 * In Creator, just open `CMakeLists.txt`, assign a Qt version to the project, then first hit the *Build* (`Ctrl-B`) and then afterwards the *Run* (`Ctrl-R`) button.  
-* On the command line, `cd` to the BrickStore sources, then run `./configure && make`. If you want to build against a specific Qt version, you can set the path to that Qt installation's `qmake` executable via `./configure --qmake /path/to/qmake`.
-After building, the binary is available in the `bin` directory.
+* On the command line, `cd` to the BrickStore sources, then run `./configure && cmake --build .`. If you want to build against a specific Qt version, you can set the path to that Qt installation's `qmake` executable via `./configure --qmake /path/to/qmake`.
+After building, for Linux and Windows the binary is available in the `bin` sub-directory. Android, iOS and macOS bundles are directly created in the build directory.
