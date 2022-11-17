@@ -2,12 +2,10 @@ Currently maintained translations:
 - English
 - German
 - French
+- Spanish
+- Swedish
 
-Partial, currently unmaintained translations:
-- Dutch
-- Slovene
-
-See also this file for a list of (ex) maintainers: <https://github.com/rgriebl/brickstore/blob/master/translations/translations.xml>
+See also this file for a list of maintainers: <https://github.com/rgriebl/brickstore/blob/master/translations/translations.json>
 
 Here's how you can translate BrickStore into another language:
 
@@ -16,7 +14,7 @@ Here's how you can translate BrickStore into another language:
 Check if a (partial) translation already exists for the language you are aiming for here: <https://github.com/rgriebl/brickstore/blob/master/translations>
 If it doesn't exist yet, then please open an issue on GitHub, so that I can add an empty translation as a starting point.
 
-You then need to either clone the git repository or download it as a ZIP file: [Download link](https://github.com/rgriebl/brickstore/archive/refs/heads/master.zip) and unpack it.
+You then need to either clone the BrickStore git repository or download it as a ZIP file: [Download link](https://github.com/rgriebl/brickstore/archive/refs/heads/master.zip) and unpack it.
 
 ## Get the translation tool, called Qt Linguist
 
@@ -46,3 +44,13 @@ BrickStore will now use your specified `qm` file, with English as a fallback for
 ## Get your translations into BrickStore
 
 If you know your way around GitHub, then the easiest thing would be open a pull-request with your changes on the `ts` file. If you just downloaded the ZIP file in the first place, then please open a new issue and attach your modified `ts` file. I will then merge it into the next release.
+
+## Maintaining the translation over time
+
+It is important to keep your local copy (or checkout) of the BrickStore source code up-to-date. Otherwise the powerful `Sources and Forms` preview in linguist will become less and less useful over time, as it cannot match the translations to dialogs or the source code anymore.
+So *before* you do any translation work, always do an update first:
+
+* The easiest way to keep the sources up-to-date is using git: a quick `git pull` and you have all the latest changes. If you sent me an translation file via e-mail, you have to undo your local changes via `git checkout .` first though.
+* If you are not familiar with git, then you can of course re-download the source code as a ZIP file (see [Get the sources](#get-the-sources) above for a link), delete the old source code folder and unzip the download to a new folder.
+
+Only *then* should you open the updated `brickstore_XX.ts` file in linguist and start translating.
