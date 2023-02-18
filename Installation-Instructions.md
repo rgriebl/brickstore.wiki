@@ -37,8 +37,11 @@ an `Open Anyway` button to finally unblock BrickStore.
 Please note that the Debian *Backend* package is a command-line only utility and its only purpose is to generate BrickStore's database. It is not usable for anything else.
 
 ### Ubuntu 22.04
-Just install the package using your system's package manager, or the command line
-(`sudo apt install ./package.deb`).
+If double-clicking the downloaded package brings up the archive manager instead of the software center, you need to fix Ubuntu first: https://itsfoss.com/cant-install-deb-file-ubuntu/
+Of course you can always install via the command line as well: `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_2022.11.2_amd64.deb`
+
+### Mint 21
+You can install the Ubuntu 22.04 package, but the graphical installer might not able to parse the dependencies correctly: `Error: Dependency is not satisfiable: qt6-base-abi`. If that's the case, the simplest solution is to open a terminal and `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_2022.11.2_amd64.deb`
 
 ### Arch
 Arch has a well maintained package, available directly via AUR: https://aur.archlinux.org/packages/brickstore
