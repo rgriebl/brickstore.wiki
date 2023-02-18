@@ -21,7 +21,7 @@ happen, but then again we are talking about Windows...
 
 ## macOS
 The application is a universal one, so you will automatically use the native ARM version when
-running on an M1 powered machine and the Intel version otherwise.
+running on an M1 or M2 powered machine and the Intel version otherwise.
 
 Open the DMG image, drag the BrickStore icon to the `Applications` folder and eject the BrickStore
 image again, as you would on any other software installation.
@@ -38,10 +38,12 @@ Please note that the Debian *Backend* package is a command-line only utility and
 
 ### Ubuntu 22.04
 If double-clicking the downloaded package brings up the archive manager instead of the software center, you need to fix Ubuntu first: https://itsfoss.com/cant-install-deb-file-ubuntu/
-Of course you can always install via the command line as well: `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_2022.11.2_amd64.deb`
+
+Of course you can always install via the command line as well: `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_<VERSION>_amd64.deb`
 
 ### Mint 21
-You can install the Ubuntu 22.04 package, but the graphical installer might not able to parse the dependencies correctly: `Error: Dependency is not satisfiable: qt6-base-abi`. If that's the case, the simplest solution is to open a terminal and `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_2022.11.2_amd64.deb`
+You can install the Ubuntu 22.04 package, but the graphical installer currently has a bug and is not able to parse the dependencies correctly: *Error: Dependency is not satisfiable: qt6-base-abi*.
+If that's the case, the simplest solution is to open a terminal and install from there: `sudo apt install ./Downloads/Ubuntu-22.04-brickstore_<VERSION>_amd64.deb`
 
 ### Arch
 Arch has a well maintained package, available directly via AUR: https://aur.archlinux.org/packages/brickstore
