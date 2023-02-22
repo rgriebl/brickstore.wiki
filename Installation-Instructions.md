@@ -24,11 +24,13 @@ The application is a universal one, so you will automatically use the native ARM
 running on an M1 or M2 powered machine and the Intel version otherwise.
 
 Open the DMG image, drag the BrickStore icon to the `Applications` folder and eject the BrickStore
-image again, as you would on any other software installation.
-Then start BrickStore from your computer's `Applications` folder and macOS will tell you it "can't
-be opened", but gives you no way to remove this block directly. You have to go to your
-`System Preferences` (Apple menu), then to `Security & Privacy`, `General` and there you will find
-an `Open Anyway` button to finally unblock BrickStore.
+image again, as you would on any other software installation. Then start BrickStore from your
+computer's `Applications` folder.
+
+> **Only for versions older than 2023.x.y**: When you start BrickStore from your computer's `Applications`
+> folder, macOS will tell you it "can't be opened", but gives you no way to remove this block directly.
+> You have to go to your `System Preferences` (Apple menu), then to `Security & Privacy`, `General`
+> and there you will find an `Open Anyway` button to finally unblock BrickStore.
 
 ***
 
