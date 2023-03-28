@@ -1,14 +1,19 @@
-* `NEW VIDEO` Tutorial on how to Part out sets with Brickstore and upload it to Bricklink.
+There's no written documentation or tutorial for BrickStore, but there's a bunch of videos out on YouTube that should help you out.
 
-  [![ Not Just Collectibles's video on YouTube](https://i.ytimg.com/vi/Wg4sdMGDjLU/hqdefault.jpg)](https://www.youtube.com/watch?v=Wg4sdMGDjLU)`
+With new videos popping up all the time, it's hard to keep this list up to date though.
+Your best bet for helpful videos that aren't completely outdated, search for `brickstore` on YouTube, click `Filter` and sort by `Upload date`.
 
-* Brick-Slayer made a nice introduction video on using BrickStore.``
+Here's a convenient link for that: https://www.youtube.com/results?search_query=brickstore&sp=CAI%253D
 
-  [![Brick-Slayer's video on YouTube](https://img.youtube.com/vi/iG12dsSvjWc/0.jpg)](https://www.youtube.com/watch?v=iG12dsSvjWc)
+That being said, here's a small collection of channels and videos that showcase recent versions of BrickStore:
 
-  He also has other videos showcasing older versions - just check out his channel!
+GreatBrickLab has a bunch of tutorial videos:
+- https://www.youtube.com/@GreatBrickLab/search?query=brickstore
 
-* Here another quick tutorial about the *Copy values from document* functionality from Ralph:
+JustABrickInTheBucket has a series of quick tips:
+- https://www.youtube.com/@JustABrickInTheBucket/search?query=brickstore
 
-  [![Ralph's video on YouTube](https://img.youtube.com/vi/XQG1YKbeKB8/0.jpg)](https://www.youtube.com/watch?v=XQG1YKbeKB8)
 
+Here's also a few links for German speaking users:
+- https://www.youtube.com/watch?v=eG9gomDaDB4
+- https://www.youtube.com/watch?v=hfr0YQ3TGq8
