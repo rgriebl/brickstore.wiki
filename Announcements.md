@@ -1,6 +1,19 @@
-## Please Update - 2023-02-25 [](brickstore.version:2021.10.2,os.arch:x86_64)
-Due to a bug in your version of BrickStore (2021.10.2), the normal update mechanism is not working.
+## Please Update 2021.x - 2023-04-03 [](brickstore.version:2021.*)
+The BrickStore version you are using is outdated and will stop getting database updates soon. Please update to the [latest release](https://github.com/rgriebl/brickstore/releases/latest) as soon as possible.
+If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [final 2022.4.3 legacy release](https://github.com/rgriebl/brickstore/releases/tag/v2022.4.3) is available for you.
 
-BrickStore gained a lot of new features and had a lot of bugs fixed since this October 2021 release - the current release being version 2023.2.1.
 
-You have to manually install a newer version this one time to get automatic updates working again: just [download it from here](https://github.com/rgriebl/brickstore/releases) and follow the linked installation instructions.
+## Please Update 2022.1.x - 2023-04-03 [](brickstore.version:2022.1.*)
+The BrickStore version you are using is outdated and will stop getting database updates soon. Please update to the [latest release](https://github.com/rgriebl/brickstore/releases/latest) as soon as possible.
+If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [final 2022.4.3 legacy release](https://github.com/rgriebl/brickstore/releases/tag/v2022.4.3) is available for you.
+
+
+## Please Update 2022.2.x - 2023-04-03 [](brickstore.version:2022.2.*)
+The BrickStore version you are using is outdated and will stop getting database updates soon. Please update to the [latest release](https://github.com/rgriebl/brickstore/releases/latest) as soon as possible.
+If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [final 2022.4.3 legacy release](https://github.com/rgriebl/brickstore/releases/tag/v2022.4.3) is available for you.
+
+
+## Please Update 2022.3.x - 2023-04-03 [](brickstore.version:2022.3.*)
+The BrickStore version you are using is outdated and will stop getting database updates soon. Please update to the [latest release](https://github.com/rgriebl/brickstore/releases/latest) as soon as possible.
+If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [final 2022.4.3 legacy release](https://github.com/rgriebl/brickstore/releases/tag/v2022.4.3) is available for you.
+
