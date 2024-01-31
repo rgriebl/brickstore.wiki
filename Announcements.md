@@ -18,4 +18,6 @@ The BrickStore version you are using is severely outdated and stopped getting da
 If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [final 2022.4.3 legacy release](https://github.com/rgriebl/brickstore/releases/tag/v2022.4.3) is available for you.
 
 
-
+## Crashes on Windows with Intel Graphics - 2024-01-31 [](os.type:windows,os.gpu.arch:intel)
+You are using the integrated Intel Graphics part of your CPU instead of a dedicated graphics card. If you are experiencing crashes with BrickStore, then please try to update to the latest drivers.
+Intel provides drivers here: https://downloadcenter.intel.com/product/80939
