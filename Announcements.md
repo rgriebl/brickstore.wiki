@@ -21,3 +21,7 @@ If you are stuck on macOS 10.13 or Windows 7, 8 and 8.1 or a 32bit Windows, a [f
 ## Crashes on Windows with Intel Graphics - 2024-01-31 [](os.type:windows,os.gpu.arch:intel)
 You are using the integrated Intel Graphics part of your CPU instead of a dedicated graphics card. If you are experiencing crashes with BrickStore, then please try to update to the latest drivers.
 Intel provides drivers here: https://downloadcenter.intel.com/product/80939
+
+
+## Ongoing variant merge on BrickLink - 2024-02-05 []()
+For the last 20 years, the BrickStore database has been regenerated daily at 04:00 UTC. In order to make your life easier with the ongoing catalog updates on BrickLink now, I've changed that to hourly updates (finished around 15min past the hour) for the time being. So if you encounter an invalid item id (e.g. cannot get price-guide data, cannot upload), an `Extras` -> `Update database` should do the trick (if not, you only have to wait one hour max and try again).
