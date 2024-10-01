@@ -1,8 +1,8 @@
 ## Database rebuild
 
-The hourly job that (re)builds BrickStore's database uses a dedicated BrickLink account  to login (from GitHub servers, unless debugging is required) and then download the following:
+The hourly job that (re)builds BrickStore's database uses a dedicated BrickLink account to login (from GitHub servers, unless debugging is required) and then download the following:
 
-* Mostly XML, but since the additonal categories for items are missing from the XML, BrickStore has to download the items as CSV as well:
+* Mostly XML, but since the additional categories for items are missing from the XML, BrickStore has to download the items as CSV as well:
   - https://www.bricklink.com/catalogDownload.asp
 
 * Just plain text:
@@ -61,6 +61,6 @@ As for the authentication itself, BrickStore simulates a web browser:
 
 1. If any request returns a 302 redirection to *v2/login/page* or *login.asp?*, BrickStore will try to log in via (1.) again and then resend the request.
  
-1. If the user changes his credentials in BrickStore, and BrickStore thinks it is logged in, it will log out via */ajax/renovate/loginandout.ajax* first, before loggin in via (1.) again.
+1. If the user changes their credentials in BrickStore, and BrickStore thinks it is currently logged in, it will log out via */ajax/renovate/loginandout.ajax* first, before logging in via (1.) again.
  
-1. The first login is done lazily. That means that BrickStore will not log into BrickLink, unless an user action requires a login.
+1. The first login is done lazily. This means that BrickStore will not log into BrickLink, unless an user action requires it.
