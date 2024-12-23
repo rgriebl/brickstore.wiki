@@ -23,5 +23,7 @@ You are using the integrated Intel Graphics part of your CPU instead of a dedica
 Intel provides drivers here: https://downloadcenter.intel.com/product/80939
 
 
-## Ongoing variant merge on BrickLink - 2024-02-05 []()
-For the last 20 years, the BrickStore database has been regenerated daily at 04:00 UTC. In order to make your life easier with the ongoing catalog updates on BrickLink now, I've changed that to hourly updates (finished around 15min past the hour) for the time being. So if you encounter an invalid item id (e.g. cannot get price-guide data, cannot upload), an `Extras` -> `Update database` should do the trick (if not, you only have to wait one hour max and try again).
+## iOS App Availability - 2024-12-23 []()
+The iOS version of BrickStore is now available directly from the App Store, so you do not have to install Apple's Test-Flight app anymore to register as a tester.
+
+*Please be aware that the mobile versions of BrickStore still have a lot of limitations compared to the desktop versions. Most of them stem from the reduced screen size (it does work on phones and tablets), but also from the fact that developing and testing the mobile UI is very time consuming.*
